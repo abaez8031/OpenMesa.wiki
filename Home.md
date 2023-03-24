@@ -1,4 +1,5 @@
 Welcome to the OpenMesa wiki!
 
-[[Feature List|Feature List]]
+[[Feature List|Feature List]]  
+
 [[Database Schema|Database Schema]]
