@@ -13,7 +13,7 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-`Restaurants`
+## `Restaurants`
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -26,7 +26,7 @@
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-`Reservations`
+## `Reservations`
 
 | **column name** | **data type**  | **details**           |
 |-----------------|----------------|-----------------------|
@@ -37,7 +37,7 @@
 | `created_at`    | datetime       | not null              |
 | `updated_at`    | datetime       | not null              |
 
-`Reviews`
+## `Reviews`
 
 | **column name** | **data type**  | **details**           |
 |-----------------|----------------|-----------------------|
