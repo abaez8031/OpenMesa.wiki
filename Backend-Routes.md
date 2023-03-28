@@ -1,2 +1,8 @@
 
 ## `users`
+
+## `restaurants`
+
+## `reservations`
+
+## `reviews`
