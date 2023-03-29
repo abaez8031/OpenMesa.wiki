@@ -4,3 +4,4 @@ Welcome to the OpenMesa wiki!
 [[Database Schema|Database Schema]]  
 [[Sample State|Sample State]]  
 [[Backend Routes|Backend Routes]]
+[[Frontend Routes|Frontend Routes]]
