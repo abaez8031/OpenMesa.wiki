@@ -1,6 +1,6 @@
 Welcome to the OpenMesa wiki!
 
-[[Check out OpenMesa on Render!]]
+[Check out OpenMesa on Render!]()
 
 - [[Feature List|Feature List]]  
 - [[Database Schema|Database Schema]]  
