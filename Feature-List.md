@@ -8,9 +8,10 @@ OpenMesa, an OpenTable clone, is an application that allows users to make reserv
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating reservations & reviews)
 
-3. Restaurants Index
+3. Restaurants
 
 - Provides a list of restaurants in the user's location, with filters.
+- Each restaurant has an individual show page.
 
 4. Reservations
 
