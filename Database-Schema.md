@@ -18,11 +18,11 @@
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | bigInt        | not null, primary key     |
-| `name`          | string        | not null                  |
+| `name`          | string        | not null, indexed, unique |
 | `phone_number`  | string        | not null                  |
 | `address`       | string        | not null                  |
 | `cuisine`       | string        | not null                  |
-| `description`   | string        | not null                  |
+| `description`   | text          | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
