@@ -8,7 +8,7 @@ OpenMesa, an OpenTable clone, is an application that allows users to make reserv
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating reservations & reviews)
 
-## 3. Restaurants (3 days)
+## 3. Restaurants (2 days)
 
 - Provides a list of restaurants in the user's location, with filters.
 - Each restaurant has an individual show page.
@@ -19,7 +19,7 @@ OpenMesa, an OpenTable clone, is an application that allows users to make reserv
 - Users can view open reservation times.
 - Logged in users can edit/delete existing reservations.
 
-## 5. Search (3 days)
+## 5. Search (2 days)
 - Users can search for a restaurant by name or type of cuisine.
 - Restaurants can be searched for on a live map.
 
