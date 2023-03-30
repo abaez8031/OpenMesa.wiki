@@ -31,8 +31,8 @@
 | **column name** | **data type**  | **details**           |
 |-----------------|----------------|-----------------------|
 | `id`            | bigInt         | not null, primary key |
-| `user`          | references     | not null, foreign key |
-| `restaurant`    | references     | not null, foreign key |
+| `user_id`       | references     | not null, foreign key |
+| `restaurant_id` | references     | not null, foreign key |
 | `time`          | datetime       | not null              |
 | `created_at`    | datetime       | not null              |
 | `updated_at`    | datetime       | not null              |
@@ -42,8 +42,8 @@
 | **column name** | **data type**  | **details**           |
 |-----------------|----------------|-----------------------|
 | `id`            | bigInt         | not null, primary key |
-| `reviewer`      | references     | not null, foreign key |
-| `restaurant`    | references     | not null, foreign key |
+| `reviewer_id`   | references     | not null, foreign key |
+| `restaurant_id` | references     | not null, foreign key |
 | `rating`        | integer        | not null              |
 | `body`          | text           | not null              |
 | `created_at`    | datetime       | not null              |
