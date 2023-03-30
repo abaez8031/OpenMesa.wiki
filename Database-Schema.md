@@ -42,7 +42,7 @@
 | **column name** | **data type**  | **details**           |
 |-----------------|----------------|-----------------------|
 | `id`            | bigInt         | not null, primary key |
-| `reviewer_id`   | references     | not null, foreign key |
+| `user_id`       | references     | not null, foreign key |
 | `restaurant_id` | references     | not null, foreign key |
 | `rating`        | integer        | not null              |
 | `body`          | text           | not null              |
