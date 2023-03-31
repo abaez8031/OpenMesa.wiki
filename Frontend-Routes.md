@@ -11,7 +11,7 @@
     * Reservations Index  
       - ReversationIndexItem
 - `reservations/reservationId`  
-    Reservation Show Page
+    - Reservation Show Page
 - `reservations/reservationId/edit`  
     * Edit reservation form   
 - `/reviews/new`  
