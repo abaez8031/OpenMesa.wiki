@@ -2,10 +2,10 @@
     * Restaurants Index  
 - `/restaurants/:restaurantId`  
     * Restaurant Show Page
-    * New reservation form 
-    * Photos 
-    * Menu
-    * Reviews  
+      * New reservation form 
+      * Photos 
+      * Menu
+      * Reviews  
 - `/users/:userId`  
     * User Profile Page  
     * Reservations Index  
