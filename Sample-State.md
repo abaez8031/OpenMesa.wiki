@@ -4,10 +4,10 @@
     users: {
       1: {
         id: 1,
-        first_name: "Ariel",
-        last_name: "Baez",
-        phone_number: "7186227509",
-        email_address: "example@example.com",
+        firstName: "Ariel",
+        lastName: "Baez",
+        phoneNumber: "7186227509",
+        emailAddress: "example@example.com",
         address: "123 Main St"
       }
     },
@@ -15,7 +15,7 @@
       1: {
         id: 1,
         name: "KFC",
-        phone_number: "3475006000",
+        phoneNumber: "3475006000",
         address: "456 South St",
         cuisine: Southern,
         description: "Finger lickin' good"        
