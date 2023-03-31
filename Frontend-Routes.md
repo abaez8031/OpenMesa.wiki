@@ -1,4 +1,4 @@
-- `/`  
+- `/`
     Restaurants Index  
 - `/restaurants/:restaurantId`  
     Restaurant Show Page. Renders new reservation form, photos, menu, reviews.  
