@@ -9,7 +9,9 @@
 - `/users/:userId`  
     * User Profile Page  
     * Reservations Index  
-      - ReversationIndexItem  
+      - ReversationIndexItem
+- `reservations/reservationId`  
+    Reservation Show Page
 - `reservations/reservationId/edit`  
     * Edit reservation form   
 - `/reviews/new`  
