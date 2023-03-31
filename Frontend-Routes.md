@@ -8,7 +8,7 @@
     * Reviews  
 - `/users/:userId`  
     * User Profile Page  
-    * Renders reservations  
+    * Reservations  
 - `reservations/reservationId/edit`  
     * Edit reservation form   
 - `/reviews/new`  
