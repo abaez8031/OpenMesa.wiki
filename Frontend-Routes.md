@@ -1,7 +1,11 @@
 - `/`  
     * Restaurants Index  
 - `/restaurants/:restaurantId`  
-    * Restaurant Show Page. Renders new reservation form, photos, menu, reviews.  
+    * Restaurant Show Page
+    * New reservation form 
+    * Photos 
+    * Menu
+    * Reviews  
 - `/users/:userId`  
     * User Profile Page  
     * Renders reservations  
