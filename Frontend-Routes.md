@@ -8,7 +8,8 @@
     * Reviews  
 - `/users/:userId`  
     * User Profile Page  
-    * Reservations  
+    * Reservations Index
+      -ReversationIndexItem  
 - `reservations/reservationId/edit`  
     * Edit reservation form   
 - `/reviews/new`  
