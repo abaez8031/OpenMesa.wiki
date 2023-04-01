@@ -1,17 +1,17 @@
 ## `Users`
 
-| **column name**   | **data type** | **details**               |
-|-------------------|---------------|---------------------------|
-| `id`              | bigInt        | not null, primary key     |
-| `first_name`      | string        | not null                  |
-| `last_name`       | string        | not null                  |
-| `phone_number`    | string        | not null                  |
-| `email_address`   | string        | not null, indexed, unique |
-| `address`         | string        |                           |
-| `password_digest` | string        | not null                  |
-| `session_token`   | string        | not null, indexed, unique |
-| `created_at`      | datetime      | not null                  |
-| `updated_at`      | datetime      | not null                  |
+| **column name**           | **data type** | **details**               |
+|---------------------------|---------------|---------------------------|
+| `id`                      | bigInt        | not null, primary key     |
+| `first_name`              | string        | not null                  |
+| `last_name`               | string        | not null                  |
+| `phone_number`            | string        | not null                  |
+| `email_address`           | string        | not null, indexed, unique |
+| `primary_dining_location` | string        |                           |
+| `password_digest`         | string        | not null                  |
+| `session_token`           | string        | not null, indexed, unique |
+| `created_at`              | datetime      | not null                  |
+| `updated_at`              | datetime      | not null                  |
 
 ## `Restaurants`
 
