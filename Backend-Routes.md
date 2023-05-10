@@ -2,7 +2,7 @@
 ## `users`
 
 `POST /api/users` - Create  a new user  
-`PATCH /api/users/:id` - Update an exisiting user  
+`PATCH /api/users/:id` - Update an existing user  
 
 ## `session`
 
